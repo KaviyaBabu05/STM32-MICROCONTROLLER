@@ -14,6 +14,6 @@
 | 12 | **PWM** | [View Code](./STM%20GITHUB/PWM/PROGRAM/main.c) | <a href="./STM%20GITHUB/PWM/OUTPUT/PWM.png"><img src="./STM%20GITHUB/PWM/OUTPUT/PWM.png" width="180" alt="PWM Output"></a> |
 | 13 | **SPI** | [View Code](./STM%20GITHUB/SPI/PROGRAM/main.c) | <a href="./STM%20GITHUB/SPI/OUTPUT/SPI.png"><img src="./STM%20GITHUB/SPI/OUTPUT/SPI.png" width="180" alt="SPI Output"></a> |
 | 14 | **Timer 1** | [View Code](./STM%20GITHUB/TIMER%201/PROGRAM/main.c) | <a href="./STM%20GITHUB/TIMER%201/OUTPUT/TIMER%201.png"><img src="./STM%20GITHUB/TIMER%201/OUTPUT/TIMER%201.png" width="180" alt="Timer 1 Output"></a> |
-| 15 | **Timer 2** | [View Code](./STM%20GITHUB/TIMER%202/PROGRAM/main.c) | <a href="./STM%20GITHUB/TIMER%202/OUTPUT/TIMER%202.png"><img src="./STM%20GITHUB/TIMER%202/OUTPUT/TIMER%202.png" width="180" alt="Timer 2 Output"></a> |
+| 15 | **Timer 2** | [View Code](./STM%20GITHUB/TIMER%202/PROGRAM/main.c) | <a href="./STM%20GITHUB/TIMER%202/OUTPUT/TIMER%202.png"><img src="./STM%20GITHUB/TIMER%202/OUTPUT/TIMER 2(2).png" width="180" alt="Timer 2 Output"></a> |
 | 16 | **Timer 9** | [View Code](./STM%20GITHUB/TIMER%209/PROGRAM/main.c) | <a href="./STM%20GITHUB/TIMER%209/OUTPUT/TIMER%209.png"><img src="./STM%20GITHUB/TIMER%209/OUTPUT/TIMER%209.png" width="180" alt="Timer 9 Output"></a> |
 | 17 | **USART** | [View Code](./STM%20GITHUB/USART/PROGRAM/main.c) | <a href="./STM%20GITHUB/USART/OUTPUT/USART.png"><img src="./STM%20GITHUB/USART/OUTPUT/USART.png" width="180" alt="USART Output"></a> |
