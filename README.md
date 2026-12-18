@@ -9,32 +9,6 @@ This repository contains STM32F401RE microcontroller programs developed and simu
 - **Simulation:** Proteus Design Suite
 - **Language:** Embedded C
 
-## Repository Structure
-
-```text
-STM32-MICROCONTROLLER/
-└── STM GITHUB/
-    ├── 7 SEGMENT ANODE/
-    │   ├── OUTPUT/
-    │   └── PROGRAM/main.c
-    ├── 7 SEGMENT CATHODE/
-    ├── CAMPARE/
-    ├── CAPTURE/
-    ├── COUNTER/
-    ├── I2C/
-    ├── LCD MOVING/
-    ├── LCD/
-    ├── LED BLINK/
-    ├── LED ON & OFF/
-    ├── LED WITH HEADERS FILES/
-    ├── PWM/
-    ├── SPI/
-    ├── TIMER 1/
-    ├── TIMER 2/
-    ├── TIMER 9/
-    └── USART/
-```
-
 ## How to Run STM32 Programs
 
 1. Open the project folder from the table below.
@@ -48,23 +22,23 @@ STM32-MICROCONTROLLER/
 
 | No. | Project | Source Code | Simulation Output |
 | --- | --- | --- | --- |
-| 1 | 7 Segment Anode | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/7%20SEGMENT%20ANODE/PROGRAM/main.c) | [<img src="https://raw.githubusercontent.com/KaviyaBabu05/STM32-MICROCONTROLLER/main/STM%20GITHUB/7%20SEGMENT%20ANODE/OUTPUT/COMMON%20ANODE.png" width="200">](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/7%20SEGMENT%20ANODE/OUTPUT/COMMON%20ANODE.png) |
-| 2 | 7 Segment Cathode | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/7%20SEGMENT%20CATHODE/PROGRAM/main.c) | [View Output](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/tree/main/STM%20GITHUB/7%20SEGMENT%20CATHODE/OUTPUT) |
-| 3 | Compare | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/CAMPARE/PROGRAM/main.c) | [View Output](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/tree/main/STM%20GITHUB/CAMPARE/OUTPUT) |
-| 4 | Capture | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/CAPTURE/PROGRAM/main.c) | [View Output](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/tree/main/STM%20GITHUB/CAPTURE/OUTPUT) |
-| 5 | Counter | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/COUNTER/PROGRAM/main.c) | [View Output](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/tree/main/STM%20GITHUB/COUNTER/OUTPUT) |
-| 6 | I2C | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/I2C/PROGRAM/main.c) | [View Output](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/tree/main/STM%20GITHUB/I2C/OUTPUT) |
-| 7 | LCD Moving | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/LCD%20MOVING/PROGRAM/main.c) | [View Output](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/tree/main/STM%20GITHUB/LCD%20MOVING/OUTPUT) |
-| 8 | LCD | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/LCD/PROGRAM/main.c) | [View Output](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/tree/main/STM%20GITHUB/LCD/OUTPUT) |
-| 9 | LED Blink | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/LED%20BLINK/PROGRAM/main.c) | [View Output](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/tree/main/STM%20GITHUB/LED%20BLINK/OUTPUT) |
-| 10 | LED ON & OFF | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/LED%20ON%20%26%20OFF/PROGRAM/main.c) | [View Output](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/tree/main/STM%20GITHUB/LED%20ON%20%26%20OFF/OUTPUT) |
-| 11 | LED With Header Files | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/LED%20WITH%20HEADERS%20FILES/PROGRAM/main.c) | [View Output](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/tree/main/STM%20GITHUB/LED%20WITH%20HEADERS%20FILES/OUTPUT) |
-| 12 | PWM | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/PWM/PROGRAM/main.c) | [View Output](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/tree/main/STM%20GITHUB/PWM/OUTPUT) |
-| 13 | SPI | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/SPI/PROGRAM/main.c) | [View Output](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/tree/main/STM%20GITHUB/SPI/OUTPUT) |
-| 14 | Timer 1 | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/TIMER%201/PROGRAM/main.c) | [View Output](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/tree/main/STM%20GITHUB/TIMER%201/OUTPUT) |
-| 15 | Timer 2 | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/TIMER%202/PROGRAM/main.c) | [View Output](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/tree/main/STM%20GITHUB/TIMER%202/OUTPUT) |
-| 16 | Timer 9 | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/TIMER%209/PROGRAM/main.c) | [View Output](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/tree/main/STM%20GITHUB/TIMER%209/OUTPUT) |
-| 17 | USART | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/USART/PROGRAM/main.c) | [View Output](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/tree/main/STM%20GITHUB/USART/OUTPUT) |
+| 1 | 7 Segment Anode | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/7%20SEGMENT%20ANODE/PROGRAM/main.c) | [<img src="https://raw.githubusercontent.com/KaviyaBabu05/STM32-MICROCONTROLLER/main/STM%20GITHUB/7%20SEGMENT%20ANODE/OUTPUT/output.png" width="200">](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/7%20SEGMENT%20ANODE/OUTPUT/output.png) |
+| 2 | 7 Segment Cathode | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/7%20SEGMENT%20CATHODE/PROGRAM/main.c) | [<img src="https://raw.githubusercontent.com/KaviyaBabu05/STM32-MICROCONTROLLER/main/STM%20GITHUB/7%20SEGMENT%20CATHODE/OUTPUT/output.png" width="200">](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/7%20SEGMENT%20CATHODE/OUTPUT/output.png) |
+| 3 | Compare | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/CAMPARE/PROGRAM/main.c) | [<img src="https://raw.githubusercontent.com/KaviyaBabu05/STM32-MICROCONTROLLER/main/STM%20GITHUB/CAMPARE/OUTPUT/output.png" width="200">](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/CAMPARE/OUTPUT/output.png) |
+| 4 | Capture | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/CAPTURE/PROGRAM/main.c) | [<img src="https://raw.githubusercontent.com/KaviyaBabu05/STM32-MICROCONTROLLER/main/STM%20GITHUB/CAPTURE/OUTPUT/output.png" width="200">](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/CAPTURE/OUTPUT/output.png) |
+| 5 | Counter | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/COUNTER/PROGRAM/main.c) | [<img src="https://raw.githubusercontent.com/KaviyaBabu05/STM32-MICROCONTROLLER/main/STM%20GITHUB/COUNTER/OUTPUT/output.png" width="200">](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/COUNTER/OUTPUT/output.png) |
+| 6 | I2C | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/I2C/PROGRAM/main.c) | [<img src="https://raw.githubusercontent.com/KaviyaBabu05/STM32-MICROCONTROLLER/main/STM%20GITHUB/I2C/OUTPUT/output.png" width="200">](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/I2C/OUTPUT/output.png) |
+| 7 | LCD Moving | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/LCD%20MOVING/PROGRAM/main.c) | [<img src="https://raw.githubusercontent.com/KaviyaBabu05/STM32-MICROCONTROLLER/main/STM%20GITHUB/LCD%20MOVING/OUTPUT/output.png" width="200">](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/LCD%20MOVING/OUTPUT/output.png) |
+| 8 | LCD | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/LCD/PROGRAM/main.c) | [<img src="https://raw.githubusercontent.com/KaviyaBabu05/STM32-MICROCONTROLLER/main/STM%20GITHUB/LCD/OUTPUT/output.png" width="200">](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/LCD/OUTPUT/output.png) |
+| 9 | LED Blink | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/LED%20BLINK/PROGRAM/main.c) | [<img src="https://raw.githubusercontent.com/KaviyaBabu05/STM32-MICROCONTROLLER/main/STM%20GITHUB/LED%20BLINK/OUTPUT/output.png" width="200">](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/LED%20BLINK/OUTPUT/output.png) |
+| 10 | LED ON & OFF | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/LED%20ON%20%26%20OFF/PROGRAM/main.c) | [<img src="https://raw.githubusercontent.com/KaviyaBabu05/STM32-MICROCONTROLLER/main/STM%20GITHUB/LED%20ON%20%26%20OFF/OUTPUT/output.png" width="200">](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/LED%20ON%20%26%20OFF/OUTPUT/output.png) |
+| 11 | LED With Header Files | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/LED%20WITH%20HEADERS%20FILES/PROGRAM/main.c) | [<img src="https://raw.githubusercontent.com/KaviyaBabu05/STM32-MICROCONTROLLER/main/STM%20GITHUB/LED%20WITH%20HEADERS%20FILES/OUTPUT/output.png" width="200">](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/LED%20WITH%20HEADERS%20FILES/OUTPUT/output.png) |
+| 12 | PWM | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/PWM/PROGRAM/main.c) | [<img src="https://raw.githubusercontent.com/KaviyaBabu05/STM32-MICROCONTROLLER/main/STM%20GITHUB/PWM/OUTPUT/output.png" width="200">](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/PWM/OUTPUT/output.png) |
+| 13 | SPI | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/SPI/PROGRAM/main.c) | [<img src="https://raw.githubusercontent.com/KaviyaBabu05/STM32-MICROCONTROLLER/main/STM%20GITHUB/SPI/OUTPUT/output.png" width="200">](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/SPI/OUTPUT/output.png) |
+| 14 | Timer 1 | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/TIMER%201/PROGRAM/main.c) | [<img src="https://raw.githubusercontent.com/KaviyaBabu05/STM32-MICROCONTROLLER/main/STM%20GITHUB/TIMER%201/OUTPUT/output.png" width="200">](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/TIMER%201/OUTPUT/output.png) |
+| 15 | Timer 2 | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/TIMER%202/PROGRAM/main.c) | [<img src="https://raw.githubusercontent.com/KaviyaBabu05/STM32-MICROCONTROLLER/main/STM%20GITHUB/TIMER%202/OUTPUT/output.png" width="200">](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/TIMER%202/OUTPUT/output.png) |
+| 16 | Timer 9 | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/TIMER%209/PROGRAM/main.c) | [<img src="https://raw.githubusercontent.com/KaviyaBabu05/STM32-MICROCONTROLLER/main/STM%20GITHUB/TIMER%209/OUTPUT/output.png" width="200">](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/TIMER%209/OUTPUT/output.png) |
+| 17 | USART | [View Code](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/USART/PROGRAM/main.c) | [<img src="https://raw.githubusercontent.com/KaviyaBabu05/STM32-MICROCONTROLLER/main/STM%20GITHUB/USART/OUTPUT/output.png" width="200">](https://github.com/KaviyaBabu05/STM32-MICROCONTROLLER/blob/main/STM%20GITHUB/USART/OUTPUT/output.png) |
 
 ## Learning Objectives
 
